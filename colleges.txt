@@ -1,0 +1,47 @@
+PSG College Of Technology
+Type: Engineering College
+Location: Coimbatore
+Rating: 4.5
+Description: PSG College of Technology is one of the most reputed engineering and technology institutes in Tamil Nadu. It is known for strong academics, excellent faculty, industry collaborations, and high placement records. The college offers B.Tech, M.Tech, MBA, and doctoral programs and is often ranked among the top engineering colleges in South India.
+
+Amrita Vishwa Vidyapeetham, Coimbatore
+Type: Deemed University
+Location: Coimbatore
+Rating: 4.4
+Description: Amrita Vishwa Vidyapeetham is a well-known deemed university offering programs in engineering, management, arts, sciences, medicine, and research. It attracts students from across India and is highly ranked nationally for academics, research, and placements.
+
+Coimbatore Institute of Technology
+Type: Government-Aided Engineering College
+Location: Coimbatore
+Rating: 4.3
+Description: Coimbatore Institute of Technology (CIT) is a government-aided autonomous engineering college. It is popular for core engineering branches such as Computer Science, Electrical, Electronics, and Mechanical Engineering. The college is known for good infrastructure and strong industry exposure.
+
+SNS College of Technology
+Type: Engineering College
+Location: Coimbatore
+Rating: 4.5
+Description: SNS College of Technology is affiliated with Anna University and offers engineering and technology programs. The college provides modern laboratories, industry-focused learning, placement support, and opportunities for innovation and extracurricular activities.
+
+Kumaraguru College of Technology
+Type: Autonomous Engineering College
+Location: Coimbatore
+Rating: 4.5
+Description: Kumaraguru College of Technology (KCT) is a private autonomous engineering college known for its innovative curriculum, strong industry interface, and placement opportunities. The college encourages technical events, startups, and higher education prospects.
+
+Sri Krishna College of Engineering and Technology
+Type: Engineering College
+Location: Coimbatore
+Rating: 4.3
+Description: Sri Krishna College of Engineering and Technology (SKCET) offers undergraduate and postgraduate programs in engineering and technology. The college is known for a good campus environment, student activities, and consistent placement support.
+
+Rathinam College of Arts and Science
+Type: Arts and Science College
+Location: Coimbatore
+Rating: 4.2
+Description: Rathinam College of Arts and Science provides courses in arts, commerce, science, and management at undergraduate and postgraduate levels. The institution focuses on skill development, industry exposure, and holistic education.
+
+Sri Krishna Arts and Science College
+Type: Arts and Science College
+Location: Coimbatore
+Rating: 4.5
+Description: Sri Krishna Arts and Science College offers undergraduate and postgraduate programs in arts, science, commerce, and management. The college is known for academic excellence, research opportunities, and is ranked among top degree colleges in India.
